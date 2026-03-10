@@ -64,7 +64,6 @@ Example placeholders:
 ```bash
 N8N_WEBHOOK_URL=<your-upstream-webhook-url>
 TRUST_PROXY_HEADERS=false
-RATE_LIMIT_SECRET=<optional-local-secret-if-used-outside-this-codebase>
 ```
 
 ## Environment variables
@@ -73,7 +72,6 @@ RATE_LIMIT_SECRET=<optional-local-secret-if-used-outside-this-codebase>
 | --- | --- | --- |
 | `N8N_WEBHOOK_URL` | Yes | Upstream webhook URL used by `/api/chat` to obtain assistant responses. |
 | `TRUST_PROXY_HEADERS` | Optional | Enables forwarded-header IP detection for rate limiting. Set this only when the app is behind a trusted reverse proxy. |
-| `RATE_LIMIT_SECRET` | Optional | Present in the inspected local environment, but not referenced by the checked-in application code. Keep it local if your surrounding infrastructure uses it. |
 
 ## Upstream webhook contract
 
