@@ -112,9 +112,3 @@ No deployment platform configuration is documented in this README beyond those s
 - `npm run start` serves the production build.
 - `npm run lint` runs ESLint.
 - `npm run test` runs Vitest. No test files were visible in the inspected repository snapshot.
-
-## Notes for public publication
-
-- Do not commit real `.env` files or copied secret values.
-- Review all hard-coded public branding, links, and copy to confirm they are intended for a public repository.
-- Review deployment and infrastructure files separately before publishing, especially anything that references real upstream services.
