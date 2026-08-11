@@ -1,0 +1,14 @@
+services:
+  app:
+    container_name: egekaya-ai
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: egekaya-ai:prod
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      PORT: "3002"
+    ports:
+      - "3002:3002"

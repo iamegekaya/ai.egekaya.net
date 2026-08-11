@@ -1,0 +1,33 @@
+# Version control and local agent/runtime state
+.git/
+.codebase-memory/
+.claude/settings.local.json
+
+# Secrets, credentials, certificates, and local databases
+.env*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+
+# Dependencies, generated output, caches, and deployment state
+node_modules/
+.next/
+dist/
+out/
+coverage/
+.vercel/
+.turbo/
+*.tsbuildinfo
+.eslintcache
+
+# Project-specific private or binary media
+public/profile.*
+*.DS_Store
+*.log

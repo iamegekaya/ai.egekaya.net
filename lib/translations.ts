@@ -67,7 +67,7 @@ export const translations = {
       placeholder: "Ask a question about Ege Kaya...",
       disclaimer: "AI can make mistakes.",
       contact: "Contact",
-      contactUrl: "https://egekaya.net/en/contact",
+      contactUrl: "https://egekaya.net/contact",
       copyright: "© 2026 Ege Kaya – egekaya.net. All rights reserved.",
       submitLabel: "Send message",
     },
